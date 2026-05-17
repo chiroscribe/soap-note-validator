@@ -1,0 +1,48 @@
+{
+  "name": "@chiroscribe/soap-note-validator",
+  "version": "0.1.0",
+  "description": "Structural completeness check for chiropractic SOAP notes — detects missing sections, ICD-10 codes, and treatment frequency cues. Returns a 0–100 score with actionable findings.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import tsx --test src/__tests__/validator.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "soap-notes",
+    "chiropractic",
+    "validator",
+    "clinical-documentation",
+    "icd-10",
+    "ehr",
+    "healthcare"
+  ],
+  "author": "ChiroScribe LLC <support@chiroscribe.io> (https://chiroscribe.io)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chiroscribe/soap-note-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chiroscribe/soap-note-validator/issues"
+  },
+  "homepage": "https://github.com/chiroscribe/soap-note-validator#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}
